@@ -1,14 +1,5 @@
-# SentinelWeb
+<img width="2000" height="500" alt="SentinelWeb Cybersecurity Banner" src="https://github.com/user-attachments/assets/05846608-2d81-49b0-8a7a-1484ca8fd8f1" />
 
-> Intelligent Phishing URL Detection System powered by Machine Learning & Generative AI
-
-[![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com/)
-[![Scikit-Learn](https://img.shields.io/badge/scikit--learn-1.6+-orange.svg)](https://scikit-learn.org/)
-[![Chrome Extension](https://img.shields.io/badge/Chrome%20Extension-Manifest%20V3-yellow.svg)](https://developer.chrome.com/docs/extensions/mv3/intro/)
-[![Gemini](https://img.shields.io/badge/Google%20Gemini-Explanation%20Layer-8E75B2.svg)](https://ai.google.dev/)
-
----
 
 ## 1. Project Identity & Purpose
 
